@@ -21,6 +21,7 @@ export type Database = {
           updated_by: string | null
           value: string | null
         }
+        ComputedFields: never
         Insert: {
           key: string
           updated_at?: string
@@ -46,6 +47,7 @@ export type Database = {
           row_id: string | null
           table_name: string
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor_id?: string | null
@@ -99,6 +101,7 @@ export type Database = {
           survey_fillouts: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           ad_spend?: number | null
           appointments_booked?: number | null
@@ -179,6 +182,7 @@ export type Database = {
           id: string
           latest_booked_at: string
         }
+        ComputedFields: never
         Insert: {
           booking_count?: number
           booking_type: string
@@ -219,6 +223,7 @@ export type Database = {
           source: string | null
           submitted_at: string
         }
+        ComputedFields: never
         Insert: {
           contact_id?: string | null
           created_at?: string
@@ -254,6 +259,7 @@ export type Database = {
           status: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           campaign_name: string
           client_id: string
@@ -295,6 +301,7 @@ export type Database = {
           last_synced_at: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           client_id: string
           created_at?: string
@@ -339,6 +346,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           ad_account_status?: string | null
           client_name: string
@@ -387,6 +395,7 @@ export type Database = {
           id: string
           raw_payload: Json | null
         }
+        ComputedFields: never
         Insert: {
           agent_name?: string | null
           call_direction?: string | null
@@ -449,6 +458,7 @@ export type Database = {
           received_at: string
           source: string | null
         }
+        ComputedFields: never
         Insert: {
           client_id: string
           contact_email?: string | null
@@ -510,6 +520,7 @@ export type Database = {
           setter: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           ad_spend?: number | null
           appointments_booked?: number | null
@@ -589,6 +600,7 @@ export type Database = {
           user_id: string
           weekly_reports: boolean | null
         }
+        ComputedFields: never
         Insert: {
           agency_name?: string | null
           agency_website?: string | null
@@ -645,6 +657,7 @@ export type Database = {
           updated_at: string
           upsell_mrr: number | null
         }
+        ComputedFields: never
         Insert: {
           base_clients?: number | null
           base_starting_mrr?: number | null
@@ -718,6 +731,7 @@ export type Database = {
           id: string
           processed_at: string
         }
+        ComputedFields: never
         Insert: {
           channel_id?: string | null
           client_id?: string | null
@@ -760,6 +774,7 @@ export type Database = {
           source: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           date: string
@@ -815,6 +830,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
